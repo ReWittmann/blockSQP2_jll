@@ -1,77 +1,77 @@
 [[blockSQP2]]
 arch = "aarch64"
-git-tree-sha1 = "e94f0a7853967faf94029a35ff8c7b6ba02652bc"
+git-tree-sha1 = "78e4227c984bff77118aed7545f7061c37ede056"
 os = "macos"
 
     [[blockSQP2.download]]
-    sha256 = "0e386b40c71d57897a95f029ca2d8ab7bd99d762681009707f24eb356b5f747d"
-    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.aarch64-apple-darwin.tar.gz"
+    sha256 = "87bf5238b3155f7116fb080f37c1dae2df90f9ee5c54fff57ca67d1d3d0ce494"
+    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.2+0/blockSQP2.v0.2.2.aarch64-apple-darwin.tar.gz"
 [[blockSQP2]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "07341454ce6857f5b25ccb1ae74ee03c8c488288"
+git-tree-sha1 = "b68d0db9baebcbd9ac21f811809b6d05f16930f4"
 libc = "glibc"
 os = "linux"
 
     [[blockSQP2.download]]
-    sha256 = "cb55542048a9e9f9431732ecbb4f801dd1966fe855a4a682e09b76d206f3801d"
-    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "0a9a305928e1fd8874be7a9ec4f397c513c1a982f68d7f6d30c9afcb2542cfb5"
+    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.2+0/blockSQP2.v0.2.2.aarch64-linux-gnu-cxx11.tar.gz"
 [[blockSQP2]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "904c5809ed2c932de24ab830e43140a7af7625ce"
+git-tree-sha1 = "3a9cc503223cd15ef00c452c9badad04623d9173"
 libc = "glibc"
 os = "linux"
 
     [[blockSQP2.download]]
-    sha256 = "069543d924e5c6d681e27483858ebd6e89ce0d65e603879eeec9e790b8af939f"
-    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "1362976b4737af1e225b56b28a3cf39ceba63071c13ed957c9a7f74b9d73963c"
+    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.2+0/blockSQP2.v0.2.2.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[blockSQP2]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6528cf97e54f57d4910b35df36d75c8587c980ad"
+git-tree-sha1 = "565fd167085268dba35dba811195b4d5451240b6"
 libc = "glibc"
 os = "linux"
 
     [[blockSQP2.download]]
-    sha256 = "f26a3eb073f613bc2ac3502f6dcd86fd7f1c7e3e342af009281f4519da3d82d2"
-    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "8bf8c28abd6f1dbe461c08842fbb0dfa6825e48e48234c3a3f08405255017a35"
+    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.2+0/blockSQP2.v0.2.2.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[blockSQP2]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "63eba617dc486458d67bf566ddaeb50c5451be6a"
+git-tree-sha1 = "f1811e50a00bb474fd9e2b6988dddf5ffa2ee8c9"
 libc = "glibc"
 os = "linux"
 
     [[blockSQP2.download]]
-    sha256 = "3cd77993d08432f8d86437bcaa1dea69dcf2cbaf471cb0de7101fc6c5a296d5e"
-    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "1ad61cbe2e20e0201e406bb01a6b0ab9df5bbc08c70c2cb1c58a650d6c370ec4"
+    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.2+0/blockSQP2.v0.2.2.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[blockSQP2]]
 arch = "x86_64"
-git-tree-sha1 = "a5b32618eb002c18f25df8773e8f8b10a4547de6"
+git-tree-sha1 = "075d84d5f00f2a24dab96eb67aaceb35effe3f05"
 os = "macos"
 
     [[blockSQP2.download]]
-    sha256 = "2cb8258d864d8d9d31c87ac53577d9191e17218935af86e82029949235cea0a3"
-    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.x86_64-apple-darwin.tar.gz"
+    sha256 = "3e2bb83699b6dd0b6ce5cd85de1055a1e9d9fb827f86cadd3d7a5b0a775cb79a"
+    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.2+0/blockSQP2.v0.2.2.x86_64-apple-darwin.tar.gz"
 [[blockSQP2]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0f0898ca8767ad7c3ef3383e91492494a9ad0191"
-os = "windows"
-
-    [[blockSQP2.download]]
-    sha256 = "2766d23527364865e5d18ef211101a4ce225281bae5f466f12d303fad44adc23"
-    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.1+0/blockSQP2.v0.2.1.x86_64-w64-mingw32-cxx11.tar.gz"
-[[blockSQP2]]
-arch = "x86_64"
-cxxstring_abi = "cxx11"
-git-tree-sha1 = "1c5eac734d74c6cea7c640f5acc6c8b00cfb0efb"
+git-tree-sha1 = "0b976df04ebbb9c233da5ec634023b90309f4cad"
 libc = "glibc"
 os = "linux"
 
     [[blockSQP2.download]]
-    sha256 = "a3d6b450be921745359d497fd13d2d74085f084d8153da3528bae0884f3ae425"
-    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.3.0+0/blockSQP2.v0.3.0.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "ef7cf8f4cd5b3cb184fe4311fe3fa3815dd0494870abec1f9c0641f60434e284"
+    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.2+0/blockSQP2.v0.2.2.x86_64-linux-gnu-cxx11.tar.gz"
+[[blockSQP2]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "2f4c2074cc41fa8e2934073054dc3d0e95516796"
+os = "windows"
+
+    [[blockSQP2.download]]
+    sha256 = "9c64f052ff908f0afbf28853680e1def030130c7fd77b396c69af659a19b1e18"
+    url = "https://github.com/ReWittmann/blockSQP2_jll/releases/download/blockSQP2-v0.2.2+0/blockSQP2.v0.2.2.x86_64-w64-mingw32-cxx11.tar.gz"
